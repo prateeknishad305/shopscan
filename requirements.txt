@@ -1,0 +1,17 @@
+# ShopScan runtime dependencies
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.5
+aiosqlite>=0.19
+python-multipart>=0.0.9
+stripe>=8.0
+
+# Shopify's bot challenge rejects clients whose TLS fingerprint is not a
+# browser's.  curl_cffi impersonates a real Chrome/Safari/Firefox signature
+# and is required - a plain httpx client gets 429 on every request.
+curl_cffi>=0.7
+httpx[http2]>=0.27
+
+# development / test
+pytest>=8.0
+pytest-asyncio>=0.23

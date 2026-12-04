@@ -1,0 +1,382 @@
+{
+  "generated_at": "2026-12-03T13:26:02Z",
+  "totals": {
+    "registered_stores": 3380,
+    "stores_with_catalogue": 2821,
+    "stores_scanned": 2626,
+    "products": 66954,
+    "collections": 16911,
+    "variants": 286423,
+    "countries": 70,
+    "currencies": 49,
+    "categories_in_use": 106,
+    "probes": 22597
+  },
+  "price_sets": {
+    "0.10-1.00": {
+      "label": "$0.10 - $1.00",
+      "products": 37628
+    },
+    "1.00-5.00": {
+      "label": "$1.00 - $5.00",
+      "products": 18365
+    },
+    "0.10-5.00": {
+      "label": "$0.10 - $5.00",
+      "products": 54569
+    },
+    "5.00-10.00": {
+      "label": "$5.00 - $10.00",
+      "products": 2415
+    },
+    "10.00-25.00": {
+      "label": "$10.00 - $25.00",
+      "products": 2103
+    },
+    "25.00-50.00": {
+      "label": "$25.00 - $50.00",
+      "products": 2596
+    },
+    "50.00-100.00": {
+      "label": "$50.00 - $100.00",
+      "products": 841
+    },
+    "100.00-250.00": {
+      "label": "$100.00 - $250.00",
+      "products": 300
+    },
+    "250.00+": {
+      "label": "$250.00 and above",
+      "products": 169
+    }
+  },
+  "top_categories": [
+    {
+      "slug": "tops",
+      "products": 10935,
+      "stores": 2184
+    },
+    {
+      "slug": "uncategorized",
+      "products": 9474,
+      "stores": 544
+    },
+    {
+      "slug": "sneakers",
+      "products": 6028,
+      "stores": 46
+    },
+    {
+      "slug": "tools-equipment",
+      "products": 2592,
+      "stores": 30
+    },
+    {
+      "slug": "lighting",
+      "products": 2382,
+      "stores": 49
+    },
+    {
+      "slug": "computers",
+      "products": 2125,
+      "stores": 23
+    },
+    {
+      "slug": "activewear",
+      "products": 1887,
+      "stores": 13
+    },
+    {
+      "slug": "sewing",
+      "products": 1659,
+      "stores": 20
+    },
+    {
+      "slug": "protein-nutrition",
+      "products": 1537,
+      "stores": 5
+    },
+    {
+      "slug": "watches",
+      "products": 1517,
+      "stores": 19
+    },
+    {
+      "slug": "hats-caps",
+      "products": 1422,
+      "stores": 67
+    },
+    {
+      "slug": "socks",
+      "products": 1411,
+      "stores": 22
+    },
+    {
+      "slug": "necklaces",
+      "products": 1375,
+      "stores": 41
+    },
+    {
+      "slug": "bedding-bath",
+      "products": 1334,
+      "stores": 37
+    },
+    {
+      "slug": "earrings",
+      "products": 1231,
+      "stores": 29
+    },
+    {
+      "slug": "dresses",
+      "products": 1053,
+      "stores": 38
+    },
+    {
+      "slug": "books",
+      "products": 1046,
+      "stores": 67
+    },
+    {
+      "slug": "bracelets",
+      "products": 1022,
+      "stores": 34
+    },
+    {
+      "slug": "home-decor",
+      "products": 999,
+      "stores": 31
+    },
+    {
+      "slug": "kids-clothing",
+      "products": 966,
+      "stores": 40
+    },
+    {
+      "slug": "handbags",
+      "products": 780,
+      "stores": 40
+    },
+    {
+      "slug": "kitchen-cookware",
+      "products": 775,
+      "stores": 43
+    },
+    {
+      "slug": "rings",
+      "products": 641,
+      "stores": 30
+    },
+    {
+      "slug": "winter-sports",
+      "products": 623,
+      "stores": 22
+    },
+    {
+      "slug": "outerwear",
+      "products": 599,
+      "stores": 40
+    }
+  ],
+  "top_stores": [
+    {
+      "domain": "uk.checkout.gymshark.com",
+      "name": "Gymshark UK",
+      "country": "GB",
+      "currency": "GBP",
+      "product_count": 7172,
+      "collection_count": 496
+    },
+    {
+      "domain": "www.jabetc.com",
+      "name": "JABETC",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 6119,
+      "collection_count": 234
+    },
+    {
+      "domain": "bread-bloom.shop",
+      "name": "Bread & Bloom",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 5328,
+      "collection_count": 16
+    },
+    {
+      "domain": "www.antibodiesinc.com",
+      "name": "Antibodies Incorporated",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 3000,
+      "collection_count": 87
+    },
+    {
+      "domain": "carriagehipandswanky.com",
+      "name": "Carriage",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 3000,
+      "collection_count": 62
+    },
+    {
+      "domain": "www.shopatchurchill.com",
+      "name": "CHURCHILL in FAIRWAY",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 3000,
+      "collection_count": 26
+    },
+    {
+      "domain": "orchardshop.com",
+      "name": "Orchard Skateshop",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 2359,
+      "collection_count": 814
+    },
+    {
+      "domain": "www.tessuti-shop.com",
+      "name": "Tessuti Fabrics - Online Fabric Store",
+      "country": "AU",
+      "currency": "AUD",
+      "product_count": 1965,
+      "collection_count": 119
+    },
+    {
+      "domain": "apricot.com.pk",
+      "name": "Apricot",
+      "country": "PK",
+      "currency": "PKR",
+      "product_count": 1811,
+      "collection_count": 144
+    },
+    {
+      "domain": "vorticwatches.com",
+      "name": "Vortic",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 1334,
+      "collection_count": 7
+    },
+    {
+      "domain": "justrighteating.com",
+      "name": "Just Right Eating",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 1294,
+      "collection_count": 3
+    },
+    {
+      "domain": "www.missions-possible.com",
+      "name": "Missions Possible",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 1269,
+      "collection_count": 30
+    },
+    {
+      "domain": "shop.bombas.com",
+      "name": "Bombas",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 1263,
+      "collection_count": 883
+    },
+    {
+      "domain": "requisitestore.co",
+      "name": "Requisite Store",
+      "country": "SG",
+      "currency": "SGD",
+      "product_count": 1151,
+      "collection_count": 12
+    },
+    {
+      "domain": "appleandoaknash.com",
+      "name": "Apple & Oak ",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 1118,
+      "collection_count": 148
+    },
+    {
+      "domain": "www.biscuit-home.com",
+      "name": "Biscuit Home",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 1041,
+      "collection_count": 217
+    },
+    {
+      "domain": "www.everfaithfulco.com",
+      "name": "Ever Faithful Co.",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 743,
+      "collection_count": 21
+    },
+    {
+      "domain": "mygrowingtraditions.com",
+      "name": "My Growing Traditions",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 654,
+      "collection_count": 461
+    },
+    {
+      "domain": "beangoods.com",
+      "name": "bean goods",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 562,
+      "collection_count": 204
+    },
+    {
+      "domain": "aus.spell.co",
+      "name": "SPELL",
+      "country": "AU",
+      "currency": "AUD",
+      "product_count": 557,
+      "collection_count": 202
+    },
+    {
+      "domain": "batchceramics.com.au",
+      "name": "BATCH CERAMICS",
+      "country": "AU",
+      "currency": "AUD",
+      "product_count": 553,
+      "collection_count": 74
+    },
+    {
+      "domain": "shop.plugin.org",
+      "name": "Plug In ICA ",
+      "country": "CA",
+      "currency": "CAD",
+      "product_count": 546,
+      "collection_count": 18
+    },
+    {
+      "domain": "nikkismithdesigns.com",
+      "name": "Nikki Smith Designs ",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 508,
+      "collection_count": 49
+    },
+    {
+      "domain": "shopinviting.com",
+      "name": "inviting : letterpress boutique",
+      "country": "US",
+      "currency": "USD",
+      "product_count": 469,
+      "collection_count": 22
+    },
+    {
+      "domain": "estrogennoosa.com",
+      "name": "Estrogen by the river",
+      "country": "AU",
+      "currency": "AUD",
+      "product_count": 469,
+      "collection_count": 21
+    }
+  ]
+}
